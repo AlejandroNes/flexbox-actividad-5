@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 2px solid black;
+}
+
+.logo-caja {
+  border: 2px solid black;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 15px;
+}
+
+.menu span {
+  border: 1px solid black;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  border: 2px solid black;
+  margin: 10px;
+  font-size: 100px;
+}
+
+.principal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.contenedor-secciones {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.seccion {
+  border: 2px solid black;
+  padding: 20px;
+  flex: 1;
+}
+
+.pie {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #e0e0e0;
+  padding: 40px 20px;
+  border-top: 2px solid black;
+}
+
+.barra-vacia {
+  width: 60%;
+  height: 30px;
+  border: 2px solid black;
+  background: white;
+  margin: 20px 0;
+}
+
+.boton {
+  padding: 10px 30px;
+  border: 2px solid black;
+  background: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.enlaces-finales {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 40px;
+  text-align: left;
+}
+
+.columna h4 {
+  margin-bottom: 10px;
+}
